@@ -1,7 +1,7 @@
-case_id,reset,enable,input_a,input_b,expected_output
-  Synthetic identifier; preserve as text (T01 to T16).
-  Reset signal; fictional practice value, 0 or 1.
-  Enable signal; fictional practice value, 0 or 1.
-  Input A; fictional practice value, 0 or 1.
-  Input B; fictional practice value, 0 or 1.
-  Expected output; fictional practice value, 0 or 1.
+Field,Meaning/handling.
+case_id,Synthetic identifier; preserve as text (T01 to T16).
+reset,Reset signal; fictional practice value, 0 or 1.
+enable,Enable signal; fictional practice value, 0 or 1.
+input_a,Input A; fictional practice value, 0 or 1.
+input_b,Input B; fictional practice value, 0 or 1.
+expected_output,Expected output; fictional practice value, 0 or 1.
